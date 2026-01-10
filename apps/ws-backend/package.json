@@ -4,7 +4,8 @@
   "type": "module",
   "private": true,
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "@repo/common": "workspace:*"
   },
   "peerDependencies": {
     "typescript": "^5"
@@ -14,4 +15,5 @@
     "uuid": "^13.0.0",
     "ws": "^8.18.3"
   }
+
 }
