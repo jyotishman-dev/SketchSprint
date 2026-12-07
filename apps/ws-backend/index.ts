@@ -7,6 +7,9 @@ import {
 import WebSocket, { WebSocketServer } from "ws";
 import { random_words } from "./utils";
 
+import { configDotenv } from "dotenv";
+configDotenv();
+
 interface ExtendedWebSocket extends WebSocket {
   userId: string;
   roomId: string;

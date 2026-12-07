@@ -69,7 +69,3 @@ cd skribbl
 docker compose -f ./ops/dev.docker-compose.yml up
  
 ```
- 
-## License
- 
-MIT
