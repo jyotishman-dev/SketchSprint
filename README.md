@@ -2,7 +2,7 @@
  
 A real-time multiplayer drawing-and-guessing game — a Skribbl.io clone built from scratch, with the WebSocket layer implemented from first principles instead of a game framework.
  
-**[Live Demo →](https://skribbl.amitesh.work/)**
+
  
 ## Why This Project
  
