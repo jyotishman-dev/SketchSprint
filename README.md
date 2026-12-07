@@ -44,8 +44,8 @@ skribbl/
  
 ```bash
 # Clone the repo
-git clone https://github.com/DevDesignAmitesh/skribbl.git
-cd skribbl
+git clone https://github.com/jyotishman-dev/SketchSprint.git
+cd SketchSprint
  
 # Install dependencies
 bun install
@@ -62,8 +62,8 @@ bun run start:client   # starts apps/client
  
 ```bash
 # Clone the repo
-git clone https://github.com/DevDesignAmitesh/skribbl.git
-cd skribbl
+git clone https://github.com/jyotishman-dev/SketchSprint.git
+cd SketchSprint
  
 # Run everything in dev mode using docker
 docker compose -f ./ops/dev.docker-compose.yml up
